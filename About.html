@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About - Notebook Store</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(120deg,#eef2ff,#f0fdfa);
+}
+
+/* HEADER SAME */
+header{
+    background:rgba(255,255,255,0.6);
+    backdrop-filter:blur(15px);
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    color:#4f46e5;
+}
+
+nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#333;
+    font-weight:600;
+    position:relative;
+}
+
+nav a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#4f46e5;
+    left:0;
+    bottom:-5px;
+    transition:0.3s;
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+/* ABOUT SECTION */
+.about-section{
+    margin:40px;
+    padding:40px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.7);
+    backdrop-filter:blur(10px);
+    text-align:center;
+    animation:fadeIn 1.5s ease;
+}
+
+.about-section h1{
+    font-size:32px;
+    color:#4f46e5;
+}
+
+.about-section p{
+    margin-top:15px;
+    font-size:18px;
+    color:#444;
+    line-height:1.6;
+}
+
+/* TEAM */
+.team{
+    margin:40px;
+    text-align:center;
+}
+
+.team h2{
+    margin-bottom:20px;
+}
+
+.members{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.member{
+    background:white;
+    padding:20px;
+    width:220px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.member:hover{
+    transform:translateY(-10px);
+}
+
+.member img{
+    width:100px;
+    border-radius:50%;
+    margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:15px;
+    background:#4f46e5;
+    color:white;
+}
+
+/* ANIMATION */
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Notebook ✨</div>
+      <nav>
+         <a href="index.html">Home</a>
+        <a href="Products.html">Products</a>
+        <a href="About.html">About</a>
+        <a href="Contact.html">Contact</a>
+    </nav>
+
+
+</header>
+
+<!-- ABOUT -->
+<div class="about-section">
+    <h1>About Our Notebook Store</h1>
+    <p>
+        We are passionate about providing high-quality notebooks that inspire creativity and productivity. 
+        Our collection includes stylish, durable, and affordable notebooks designed for students, professionals, and artists.
+    </p>
+    <p>
+        Our mission is to make writing more enjoyable by offering beautifully crafted notebooks with modern designs.
+    </p>
+</div>
+
+<!-- TEAM -->
+<div class="team">
+    <h2>Our Team</h2>
+
+    <div class="members">
+        <div class="member">
+            <img src="C:\iti\pravin.jpeg">
+            <h3>pravin</h3>
+            <p>Founder</p>
+        </div>
+
+        <div class="member">
+            <img src="C:\iti\ramji.jpeg">
+            <h3>ramji</h3>
+            <p>Developer</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    © 2026 Notebook Store | Designed with ❤️
+</footer>
+
+</body>
+</html>

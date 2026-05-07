@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Products - Notebook Store</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(120deg,#eef2ff,#f0fdfa);
+}
+
+/* ✅ SAME HEADER AS INDEX */
+header{
+    background:rgba(255,255,255,0.6);
+    backdrop-filter:blur(15px);
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    color:#4f46e5;
+}
+
+/* 🔥 SAME NAV EFFECT */
+nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#333;
+    font-weight:600;
+    position:relative;
+}
+
+nav a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#4f46e5;
+    left:0;
+    bottom:-5px;
+    transition:0.3s;
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+/* PRODUCTS */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* 🔥 SLIDER */
+.slider{
+    position:relative;
+    height:180px;
+    overflow:hidden;
+    border-radius:15px;
+}
+
+.slider img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    position:absolute;
+    opacity:0;
+    animation:slide 15s infinite;
+}
+
+.slider img:nth-child(1){animation-delay:0s;}
+.slider img:nth-child(2){animation-delay:3s;}
+.slider img:nth-child(3){animation-delay:6s;}
+.slider img:nth-child(4){animation-delay:9s;}
+.slider img:nth-child(5){animation-delay:12s;}
+
+@keyframes slide{
+    0%{opacity:0;}
+    10%{opacity:1;}
+    30%{opacity:1;}
+    40%{opacity:0;}
+    100%{opacity:0;}
+}
+
+.price{
+    color:#4f46e5;
+    font-weight:bold;
+}
+
+.btn{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:linear-gradient(135deg,#4f46e5,#06b6d4);
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ✅ SAME NAVBAR -->
+<header>
+    <div class="logo">Notebook ✨</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="Products.html">Products</a>
+        <a href="About.html">About</a>
+        <a href="Contact.html">Contact</a>
+    </nav>
+</header>
+
+<h1 style="text-align:center;margin:20px;">Our Notebook Collection 📒</h1>
+
+<div class="products">
+
+<!-- CARD 1 -->
+<div class="card">
+    <div class="slider">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1200">
+        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?q=80&w=1200">
+        <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=1200">
+        <img src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6?q=80&w=1200">
+        <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?q=80&w=1200">
+    </div>
+    <h3>Spiral Notebook</h3>
+    <p class="price">₹50</p>
+    <button class="btn">Buy</button>
+</div>
+
+<!-- CARD 2 -->
+<div class="card">
+    <div class="slider">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?q=80&w=1200">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1200">
+        <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?q=80&w=1200">
+        <img src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6?q=80&w=1200">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1200">
+    </div>
+    <h3>Hardcover Notebook</h3>
+    <p class="price">₹120</p>
+    <button class="btn">Buy</button>
+</div>
+
+<!-- CARD 3 -->
+<div class="card">
+    <div class="slider">
+        <img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?q=80&w=1200">
+        <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=1200">
+        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?q=80&w=1200">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1200">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?q=80&w=1200">
+    </div>
+    <h3>Mini Notebook</h3>
+    <p class="price">₹30</p>
+    <button class="btn">Buy</button>
+</div>
+
+<!-- CARD 4 -->
+<div class="card">
+    <div class="slider">
+        <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?q=80&w=1200">
+        <img src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6?q=80&w=1200">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1200">
+        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?q=80&w=1200">
+        <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=1200">
+    </div>
+    <h3>Designer Notebook</h3>
+    <p class="price">₹150</p>
+    <button class="btn">Buy</button>
+</div>
+
+</div>
+
+</body>
+</html>

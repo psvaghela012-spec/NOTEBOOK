@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact - Notebook Store</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(120deg,#eef2ff,#f0fdfa);
+}
+
+/* SAME HEADER AS INDEX */
+.header{
+    background:rgba(255,255,255,0.6);
+    backdrop-filter:blur(15px);
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    color:#4f46e5;
+}
+
+.nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#333;
+    font-weight:600;
+    position:relative;
+}
+
+.nav a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#4f46e5;
+    left:0;
+    bottom:-5px;
+    transition:0.3s;
+}
+
+.nav a:hover::after{
+    width:100%;
+}
+
+/* CONTACT SECTION */
+.contact-section{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:80vh;
+}
+
+.contact-box{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    width:400px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    animation:fadeIn 1.5s ease;
+}
+
+.contact-box h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#4f46e5;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    border-radius:10px;
+    border:1px solid #ccc;
+}
+
+.btn{
+    width:100%;
+    margin-top:15px;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:linear-gradient(135deg,#4f46e5,#06b6d4);
+    color:white;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:15px;
+    background:#4f46e5;
+    color:white;
+}
+
+/* ANIMATION */
+@keyframes fadeIn{
+    from{opacity:0;transform:translateY(20px);}
+    to{opacity:1;transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">Notebook ✨</div>
+
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="Products.html">Products</a>
+        <a href="About.html">About</a>
+        <a href="Contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="contact-section">
+    <div class="contact-box">
+        <h2>Contact Us 📩</h2>
+
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="4" placeholder="Your Message"></textarea>
+
+        <button class="btn">Send Message</button>
+    </div>
+</div>
+
+<footer>
+    © 2026 Notebook Store | Designed with ❤️
+</footer>
+
+</body>
+</html\

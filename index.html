@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Notebook Store</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(120deg,#eef2ff,#f0fdfa);
+}
+
+/* HEADER */
+header{
+    background:rgba(255,255,255,0.6);
+    backdrop-filter:blur(15px);
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    color:#4f46e5;
+}
+
+nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#333;
+    font-weight:600;
+    position:relative;
+}
+
+nav a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#4f46e5;
+    left:0;
+    bottom:-5px;
+    transition:0.3s;
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+/* HERO */
+.hero{
+    margin:30px;
+    padding:60px;
+    border-radius:25px;
+    background:linear-gradient(135deg,#4f46e5,#06b6d4);
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    max-width:500px;
+    animation:fadeIn 1.5s ease;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.hero p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+.hero button{
+    background:white;
+    color:#4f46e5;
+    padding:12px 20px;
+    border:none;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.hero img{
+    width:320px;
+    border-radius:20px;
+    animation:float 3s infinite ease-in-out;
+}
+
+/* PRODUCTS */
+.container{
+    padding:20px;
+}
+
+.title{
+    text-align:center;
+    font-size:28px;
+    margin-bottom:20px;
+}
+
+.products{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:15px;
+    width:260px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    text-align:center;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* ✅ PERFECT IMAGE FIX */
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:0.4s;
+}
+
+.card:hover img{
+    transform:scale(1.08);
+}
+
+.price{
+    color:#4f46e5;
+    font-weight:bold;
+}
+
+.btn{
+    margin-top:10px;
+    padding:10px;
+    border:none;
+    background:linear-gradient(135deg,#4f46e5,#06b6d4);
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* ABOUT */
+.about{
+    margin:40px;
+    padding:30px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.7);
+    text-align:center;
+}
+
+/* CONTACT */
+.contact{
+    margin:40px;
+    padding:30px;
+    border-radius:20px;
+    background:white;
+}
+
+.contact input,.contact textarea{
+    width:100%;
+    margin-top:10px;
+    padding:10px;
+    border-radius:10px;
+    border:1px solid #ccc;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:15px;
+    background:#4f46e5;
+    color:white;
+}
+
+/* ANIMATION */
+@keyframes fadeIn{
+    from{opacity:0;transform:translateY(20px);}
+    to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Notebook ✨</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="Products.html">Products</a>
+        <a href="About.html">About</a>
+        <a href="Contact.html">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-text">
+        <h1>Premium Notebook Collection</h1>
+        <p>Stylish, durable and designed for your creativity.</p>
+        <button>Shop Now</button>
+    </div>
+    <img src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6?q=80&w=1200">
+</div>
+
+<!-- PRODUCTS -->
+<div class="container">
+    <div class="title">Our Products</div>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1200">
+            <h3>Spiral Notebook</h3>
+            <p>Daily use notebook</p>
+            <p class="price">₹50</p>
+            <button class="btn">Buy</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?q=80&w=1200">
+            <h3>Hardcover</h3>
+            <p>Premium quality</p>
+            <p class="price">₹120</p>
+            <button class="btn">Buy</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=1200">
+            <h3>Mini Notebook</h3>
+            <p>Portable & stylish</p>
+            <p class="price">₹30</p>
+            <button class="btn">Buy</button>
+        </div>
+
+    </div>
+</div>
+
+<!-- ABOUT -->
+<div class="about">
+    <h2>About Us</h2>
+    <p>We provide modern and high-quality notebooks for students and professionals.</p>
+</div>
+
+<!-- CONTACT -->
+<div class="contact">
+    <h2>Contact Us</h2>
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Message"></textarea>
+    <button class="btn">Send Message</button>
+</div>
+
+<footer>
+    © 2026 Notebook Store | Designed with ❤️
+</footer>
+
+</body>
+</html>
